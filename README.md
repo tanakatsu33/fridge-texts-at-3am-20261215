@@ -10,7 +10,7 @@ A make.fun entry for [The Fridge Texts at 3 A.M.](https://make.fun/bounty/u-jack
 
 ## How it runs
 
-`main.py` is a single-file program/v1 entry with no dependencies outside the standard library. It writes the line above as UTF-8, on one line with no trailing newline (146 characters), to `/output/entry.txt`, or to `$MAKEFUN_OUTPUT_DIR/entry.txt` if that variable is set.
+`main.py` is a single-file program/v1 entry with no dependencies outside the standard library. It writes the line above as UTF-8, on one line with no trailing newline (146 Unicode characters; 148 UTF-8 bytes), to `/output/entry.txt`, or to `$MAKEFUN_OUTPUT_DIR/entry.txt` if that variable is set.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./out python3 -P -s main.py
